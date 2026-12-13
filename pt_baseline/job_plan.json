@@ -1,0 +1,1454 @@
+[
+  {
+    "g": 0.2,
+    "T": 0.7,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_T0.70_local_repeat1.npz"
+  },
+  {
+    "g": 0.2,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.2,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_PT_repeat1.npz"
+  },
+  {
+    "g": 0.2,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_PT_repeat2.npz"
+  },
+  {
+    "g": 0.2,
+    "T": 0.7,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_T0.70_local_repeat2.npz"
+  },
+  {
+    "g": 0.2,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.2,
+    "T": 0.7,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_T0.70_local_repeat3.npz"
+  },
+  {
+    "g": 0.2,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.2,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.20_PT_repeat3.npz"
+  },
+  {
+    "g": 0.3,
+    "T": 0.7,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_T0.70_local_repeat1.npz"
+  },
+  {
+    "g": 0.3,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.3,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_PT_repeat1.npz"
+  },
+  {
+    "g": 0.3,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_PT_repeat2.npz"
+  },
+  {
+    "g": 0.3,
+    "T": 0.7,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_T0.70_local_repeat2.npz"
+  },
+  {
+    "g": 0.3,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.3,
+    "T": 0.7,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_T0.70_local_repeat3.npz"
+  },
+  {
+    "g": 0.3,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.3,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.30_PT_repeat3.npz"
+  },
+  {
+    "g": 0.4,
+    "T": 0.7,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_T0.70_local_repeat1.npz"
+  },
+  {
+    "g": 0.4,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.4,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_PT_repeat1.npz"
+  },
+  {
+    "g": 0.4,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_PT_repeat2.npz"
+  },
+  {
+    "g": 0.4,
+    "T": 0.7,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_T0.70_local_repeat2.npz"
+  },
+  {
+    "g": 0.4,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.4,
+    "T": 0.7,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_T0.70_local_repeat3.npz"
+  },
+  {
+    "g": 0.4,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.4,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.40_PT_repeat3.npz"
+  },
+  {
+    "g": 0.45,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.45_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.45,
+    "targets": [
+      1.6
+    ],
+    "ladder_targets": [
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.45_PT_repeat1.npz"
+  },
+  {
+    "g": 0.45,
+    "targets": [
+      1.6
+    ],
+    "ladder_targets": [
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.45_PT_repeat2.npz"
+  },
+  {
+    "g": 0.45,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.45_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.45,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.45_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.45,
+    "targets": [
+      1.6
+    ],
+    "ladder_targets": [
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.45_PT_repeat3.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 0.7,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_T0.70_local_repeat1.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.5,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_PT_repeat1.npz"
+  },
+  {
+    "g": 0.5,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_PT_repeat2.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 0.7,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_T0.70_local_repeat2.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 0.7,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_T0.70_local_repeat3.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.5,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.50_PT_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.5,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.50_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.9,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.90_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.0,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.00_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.1,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.10_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.2,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.20_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.4,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.40_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.8,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.80_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 2.0,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T2.00_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 2.5,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T2.50_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 3.0,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T3.00_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "ladder_targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_PT_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "ladder_targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_PT_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.5,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.50_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.9,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.90_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.0,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.00_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.1,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.10_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.2,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.20_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.4,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.40_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.8,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.80_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 2.0,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T2.00_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 2.5,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T2.50_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 3.0,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T3.00_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.5,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.50_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.9,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T0.90_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.0,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.00_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.1,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.10_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.2,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.20_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.4,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.40_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 1.8,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T1.80_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 2.0,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T2.00_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 2.5,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T2.50_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 3.0,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_T3.00_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "ladder_targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.55_PT_repeat3.npz"
+  },
+  {
+    "g": 0.6,
+    "T": 0.7,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_T0.70_local_repeat1.npz"
+  },
+  {
+    "g": 0.6,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.6,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_PT_repeat1.npz"
+  },
+  {
+    "g": 0.6,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_PT_repeat2.npz"
+  },
+  {
+    "g": 0.6,
+    "T": 0.7,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_T0.70_local_repeat2.npz"
+  },
+  {
+    "g": 0.6,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.6,
+    "T": 0.7,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_T0.70_local_repeat3.npz"
+  },
+  {
+    "g": 0.6,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.6,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.60_PT_repeat3.npz"
+  },
+  {
+    "g": 0.7,
+    "T": 0.7,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_T0.70_local_repeat1.npz"
+  },
+  {
+    "g": 0.7,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.7,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_PT_repeat1.npz"
+  },
+  {
+    "g": 0.7,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_PT_repeat2.npz"
+  },
+  {
+    "g": 0.7,
+    "T": 0.7,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_T0.70_local_repeat2.npz"
+  },
+  {
+    "g": 0.7,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.7,
+    "T": 0.7,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_T0.70_local_repeat3.npz"
+  },
+  {
+    "g": 0.7,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.7,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.70_PT_repeat3.npz"
+  },
+  {
+    "g": 0.8,
+    "T": 0.7,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_T0.70_local_repeat1.npz"
+  },
+  {
+    "g": 0.8,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.8,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_PT_repeat1.npz"
+  },
+  {
+    "g": 0.8,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_PT_repeat2.npz"
+  },
+  {
+    "g": 0.8,
+    "T": 0.7,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_T0.70_local_repeat2.npz"
+  },
+  {
+    "g": 0.8,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.8,
+    "T": 0.7,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_T0.70_local_repeat3.npz"
+  },
+  {
+    "g": 0.8,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.8,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "initial",
+    "keep": 24000,
+    "filename": "initial_g0.80_PT_repeat3.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 1.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.50_T1.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.5,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.50_PT_repeat1.npz"
+  },
+  {
+    "g": 0.5,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.50_PT_repeat2.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 1.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.50_T1.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.5,
+    "T": 1.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.50_T1.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.5,
+    "targets": [
+      0.7,
+      1.6
+    ],
+    "ladder_targets": [
+      0.7,
+      1.6
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.50_PT_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.5,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_T0.50_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.6,
+    "repeat": 0,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_T0.60_local_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "ladder_targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "repeat": 0,
+    "method": "parallel_tempering",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_PT_repeat1.npz"
+  },
+  {
+    "g": 0.55,
+    "targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "ladder_targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "repeat": 1,
+    "method": "parallel_tempering",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_PT_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.5,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_T0.50_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.6,
+    "repeat": 1,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_T0.60_local_repeat2.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.5,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_T0.50_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "T": 0.6,
+    "repeat": 2,
+    "method": "local_rerun",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_T0.60_local_repeat3.npz"
+  },
+  {
+    "g": 0.55,
+    "targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "ladder_targets": [
+      0.5,
+      0.6,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "repeat": 2,
+    "method": "parallel_tempering",
+    "phase": "extension",
+    "keep": 96000,
+    "filename": "extension_g0.55_PT_repeat3.npz"
+  }
+]

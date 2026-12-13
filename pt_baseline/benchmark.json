@@ -1,0 +1,7 @@
+{
+  "estimated_remaining_sampling_minutes": 169.56574687593275,
+  "remaining_jobs": 123,
+  "PT_benchmark_seconds": 4.707785844999989,
+  "local_benchmark_seconds": 0.11509816099987802,
+  "scope": "sampling estimate only; excludes compilation, file compression, diagnostics, plotting; host load may change"
+}

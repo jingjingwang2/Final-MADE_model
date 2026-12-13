@@ -1,0 +1,19 @@
+repeat,observable,method,eligible_g_count,target_points,sum_marginal_mean_ess,full_sampling_seconds,sum_marginal_ess_per_second,interpretation
+0,energy_per_spin,local_rerun,7,13,12146.555575612592,45.07760974099983,269.4587322930929,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+0,energy_per_spin,parallel_tempering,7,13,12403.970724574177,828.2414435570006,14.976273912717483,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+0,abs_m,local_rerun,7,13,12667.071690157793,45.07760974099983,281.00584221165127,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+0,abs_m,parallel_tempering,7,13,12697.385155032642,828.2414435570006,15.330535864641012,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+0,stripe_strength,local_rerun,7,13,12294.42395693724,45.07760974099983,272.73903890593795,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+0,stripe_strength,parallel_tempering,7,13,12215.675063647173,828.2414435570006,14.748929987353954,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+1,energy_per_spin,local_rerun,7,13,12183.553851348124,40.18982695600084,303.15019431873833,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+1,energy_per_spin,parallel_tempering,7,13,12059.588112516018,832.6005266669999,14.484242714560846,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+1,abs_m,local_rerun,7,13,12457.967682970553,40.18982695600084,309.978136920304,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+1,abs_m,parallel_tempering,7,13,11981.713042102492,832.6005266669999,14.390710380723311,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+1,stripe_strength,local_rerun,7,13,12568.214998787364,40.18982695600084,312.7213016504609,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+1,stripe_strength,parallel_tempering,7,13,12079.21933560284,832.6005266669999,14.507820916181027,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+2,energy_per_spin,local_rerun,7,13,12283.845369199198,44.736471227001175,274.58234930664696,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+2,energy_per_spin,parallel_tempering,7,13,12375.723135068716,830.8489928159986,14.895273680387632,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+2,abs_m,local_rerun,7,13,12403.294201523699,44.736471227001175,277.25240416453676,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+2,abs_m,parallel_tempering,7,13,12189.201406597489,830.8489928159986,14.670778338774412,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+2,stripe_strength,local_rerun,7,13,12249.71601631758,44.736471227001175,273.81945156470306,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample
+2,stripe_strength,parallel_tempering,7,13,12356.63057697142,830.8489928159986,14.872294103758929,sum of marginal temperature-specific ESS; not ESS for a pooled independent sample

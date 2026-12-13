@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "supplementary_after_original_final_evaluation": true,
+  "original_results_preserved": true,
+  "jobs_completed": 123,
+  "jobs_total": 123,
+  "points": 27,
+  "pt_primary_all_repeats_pass_points": 27,
+  "local_primary_all_repeats_pass_points": 25,
+  "same_environment_fully_comparable_points": 25,
+  "initial_portfolio_eligible_g": [
+    0.2,
+    0.3,
+    0.4,
+    0.45,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "archived_ml_timing_comparable": false,
+  "no_new_model_selection": true,
+  "temperature_ladder_adapted": false
+}

@@ -1,0 +1,13 @@
+{
+  "arviz": "0.22.0",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "host": "c9f73a0f8ee3",
+  "machine": "x86_64",
+  "numba": "0.64.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "threads": "serial numba kernels, four ensembles executed sequentially",
+  "timing_batch": "new local and PT are run in the same session"
+}
