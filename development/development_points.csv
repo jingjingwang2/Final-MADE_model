@@ -1,0 +1,7 @@
+g,T,role,source,sha256
+0.2,1.0,validation_unseen_T,ising_data/ising_L16_g0.20_T1.00.npz,d71466d94019d345fa8dea054c9b6da295665ac71f6e79831d324c1469b6c012
+0.3,1.2,train_point,ising_data/ising_L16_g0.30_T1.20.npz,9ce0f2a939dfb2e65743728c55b233319c5478f0440161b2b88f3c615cff6795
+0.45,2.5,validation_unseen_T,ising_data/ising_L16_g0.45_T2.50.npz,3830d18374c573def06747065e8d9e6b753915b653d47fbd507d198c7ba612e9
+0.5,1.2,train_point,ising_data/ising_L16_g0.50_T1.20.npz,227147c0cc0bed615a09a9399ce0a7ec077dc537ac8c5d07e7f6198140394383
+0.7,1.2,train_point,ising_data/ising_L16_g0.70_T1.20.npz,e53753e350a2fe11ffa8220e5c5420b6441b2471778c950ec24d5e21a667d8a1
+0.8,2.5,validation_unseen_T,ising_data/ising_L16_g0.80_T2.50.npz,31c68a01f7ca1e05f36136ab19043503895ee823628bd34bfe6f5e58841cdbac

@@ -1,0 +1,17 @@
+{
+  "stage": "conditional_MH_development",
+  "complete": true,
+  "completed_tasks": 36,
+  "expected_tasks": 36,
+  "primary_comparisons_with_both_diagnostics": 33,
+  "primary_comparisons": 36,
+  "diagnostic_flag_rows": 8,
+  "training_seeds_represented": [
+    20261127
+  ],
+  "final_test_evaluated": false,
+  "stable_model_qualified": false,
+  "protocol_sha256": "d40c1684b4fb18dd7f5f3e4db0ed4aa4f790af29346a1084436e8861ad549d38",
+  "model_sha256": "72defe09e8f07c6b1ce32a637a29293da2b136c8c3dff37db9666825e2bb0f66",
+  "interpretation": "Development benchmark only; review diagnostics, physical agreement and observable-specific ESS/s before further claims."
+}
