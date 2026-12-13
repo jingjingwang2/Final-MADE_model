@@ -1,0 +1,5 @@
+{
+  "all_sites_autoregressive": true,
+  "sequential_log_probability_agrees": true,
+  "max_log_probability_error": 4.57763671875e-05
+}

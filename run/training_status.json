@@ -1,0 +1,18 @@
+{
+  "stage": "conditional_model_development_training",
+  "training_completed": true,
+  "training_seeds_completed": [
+    20261127
+  ],
+  "formal_final_test_evaluated": false,
+  "mh_sampling_benchmarked": false,
+  "stability_across_training_seeds_established": false,
+  "split_sha256": "49aebbe41c1a432eca938eb2c93e623117df44faa3e65151ba919966cf361819",
+  "dataset_input": "/content/ising_data_backup.zip",
+  "best_model_sha256": "72defe09e8f07c6b1ce32a637a29293da2b136c8c3dff37db9666825e2bb0f66",
+  "completed_epochs": 100,
+  "best_selection_score": 0.3645600671131032,
+  "checkpoint": "best_model.pt",
+  "resume_checkpoint": "last_checkpoint.pt",
+  "interpretation": "One development seed trained; qualification requires independent final evaluation and sampling benchmarks."
+}

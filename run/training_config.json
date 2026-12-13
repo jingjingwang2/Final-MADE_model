@@ -1,0 +1,19 @@
+{
+  "seed": 20261127,
+  "L": 16,
+  "n_sites": 256,
+  "hidden": 512,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "max_epochs": 100,
+  "patience": 15,
+  "min_delta": 1e-05,
+  "selection_rule": "0.5*seen_point_macro_NLL+0.5*unseen_T_validation_macro_NLL",
+  "augmentation": [
+    "spin_inversion",
+    "transpose",
+    "periodic_translation"
+  ],
+  "split_sha256": "49aebbe41c1a432eca938eb2c93e623117df44faa3e65151ba919966cf361819"
+}

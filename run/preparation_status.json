@@ -1,0 +1,56 @@
+{
+  "stage": "data_preparation",
+  "ready_for_conditional_training": true,
+  "status": "split_frozen",
+  "reason": [],
+  "unique_points": 120,
+  "expected_points": 120,
+  "g_values": [
+    0.2,
+    0.3,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "T_values": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "split_parameters": {
+    "unseen_g": 0.55,
+    "test_temperatures": [
+      0.7,
+      1.6
+    ],
+    "validation_temperatures": [
+      1.0,
+      2.5
+    ]
+  },
+  "whole_g_test_available": true,
+  "original_chain_splits_preserved": true,
+  "pt_source_chain_splits_checked_across_T": true,
+  "legacy_nine_point_test_results_previously_seen": true,
+  "quality_caveat": "Stored scalar diagnostics do not certify all observables or full equilibration.",
+  "training_started": false,
+  "input_sha256": "8b688eeee00e99a386f4c5b722c177679737d9daf14409e8987c89d4e2aed8cd",
+  "inventory_sha256": "1c7c145463f27f18a0216b9184f8d089cff288f681e9f975c87f976c0b3dbd14",
+  "split_sha256": "49aebbe41c1a432eca938eb2c93e623117df44faa3e65151ba919966cf361819",
+  "next_stage": "Conditional MADE training using balanced parameter-point sampling and validation-only selection."
+}
