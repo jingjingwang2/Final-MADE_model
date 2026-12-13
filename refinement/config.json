@@ -1,0 +1,26 @@
+{
+  "L": 16,
+  "n_sites": 256,
+  "base_hidden": 512,
+  "local_width": 16,
+  "batch_size": 256,
+  "base_lr": 0.0001,
+  "local_lr": 0.001,
+  "weight_decay": 1e-05,
+  "max_epochs": 50,
+  "patience": 10,
+  "min_delta": 1e-05,
+  "max_seconds_per_seed": 600,
+  "pretrained_model_sha256": "72defe09e8f07c6b1ce32a637a29293da2b136c8c3dff37db9666825e2bb0f66",
+  "split_sha256": "49aebbe41c1a432eca938eb2c93e623117df44faa3e65151ba919966cf361819",
+  "selection_rule": "0.5*seen_condition_macro_NLL+0.5*unseen_T_validation_macro_NLL",
+  "architecture": "conditional_MADE_plus_shared_causal_neighbor_residual",
+  "augmentation": [
+    "spin_inversion",
+    "transpose",
+    "periodic_translation"
+  ],
+  "predefined_screening_min_median_NLL_gain": 0.001,
+  "predefined_max_group_NLL_regression": 0.001,
+  "implementation_sha256": "37cd3ddbfebe47d5455220f58d12d5f35a3d754ab3be14edd8a5166255b66512"
+}

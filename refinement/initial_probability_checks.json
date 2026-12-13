@@ -1,0 +1,6 @@
+{
+  "autoregressive_sites_checked": 256,
+  "sequential_logit_max_error": 3.5762786865234375e-06,
+  "sequential_log_q_max_error": 2.6702880859375e-05,
+  "cached_probability_check_passed": true
+}

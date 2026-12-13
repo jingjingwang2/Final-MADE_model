@@ -1,0 +1,23 @@
+[
+  {
+    "autoregressive_sites_checked": 256,
+    "sequential_logit_max_error": 2.384185791015625e-06,
+    "sequential_log_q_max_error": 1.52587890625e-05,
+    "cached_probability_check_passed": true,
+    "seed": 101
+  },
+  {
+    "autoregressive_sites_checked": 256,
+    "sequential_logit_max_error": 1.430511474609375e-06,
+    "sequential_log_q_max_error": 3.0517578125e-05,
+    "cached_probability_check_passed": true,
+    "seed": 202
+  },
+  {
+    "autoregressive_sites_checked": 256,
+    "sequential_logit_max_error": 1.6689300537109375e-06,
+    "sequential_log_q_max_error": 3.0517578125e-05,
+    "cached_probability_check_passed": true,
+    "seed": 303
+  }
+]

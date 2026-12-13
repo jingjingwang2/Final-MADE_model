@@ -1,0 +1,13 @@
+{
+  "stage": "validation_development_screen",
+  "candidate_passes_NLL_review_screen": true,
+  "best_candidate_seed": 202,
+  "median_NLL_gain": 0.008768190920992902,
+  "all_seeds_completed_at_least_10_epochs": true,
+  "all_seeds_avoid_material_seen_or_unseen_group_regression": true,
+  "provisional_choice": "candidate_for_review",
+  "validation_only": true,
+  "formal_final_test_used": false,
+  "final_model_frozen": false,
+  "seed_scope": "Three fine-tuning runs from one shared pretrained checkpoint; not independent from-scratch training."
+}

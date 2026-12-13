@@ -1,0 +1,27 @@
+{
+  "stage": "bounded_local_residual_refinement",
+  "complete": true,
+  "pretrained_model_sha256": "72defe09e8f07c6b1ce32a637a29293da2b136c8c3dff37db9666825e2bb0f66",
+  "config_sha256": "ac65bb8c6989ce308c491232498fd9ed8f716de0b2825012da11766bf9a5310e",
+  "fine_tuning_seeds_completed": [
+    101,
+    202,
+    303
+  ],
+  "shared_pretrained_start": true,
+  "independent_from_scratch_seeds": false,
+  "max_epochs_per_seed": 50,
+  "nominal_training_budget_seconds_per_seed": 600,
+  "actual_completed_epochs_by_seed": {
+    "101": 50,
+    "202": 50,
+    "303": 50
+  },
+  "candidate_passes_NLL_screen": true,
+  "best_candidate_seed": 202,
+  "final_test_evaluated": false,
+  "formal_mh_benchmark_completed": false,
+  "final_model_frozen": false,
+  "stable_model_qualified": false,
+  "next_action": "Review this single candidate, freeze either it or baseline, then perform final evaluation and report. No open-ended architecture search."
+}
