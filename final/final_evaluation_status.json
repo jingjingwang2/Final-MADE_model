@@ -1,0 +1,21 @@
+{
+  "stage": "frozen_final_evaluation",
+  "complete": true,
+  "selected_training_seed": 202,
+  "selected_model_sha256": "018c21dc1bb5ffacf7342ed9eb6bdc7c2bef15bf8382e53440d1a263c70aebca",
+  "protocol_sha256": "24f42b5beadb63cc393cb7500bac1c9504e2669ce591a9abce84529512997e58",
+  "tested_parameter_points": 27,
+  "density_evaluated_points": 120,
+  "initial_sampling_tasks": 243,
+  "extension_sampling_tasks": 27,
+  "remaining_diagnostic_flag_rows": 33,
+  "selected_model_primary_rows": 243,
+  "selected_model_primary_rows_passing": 234,
+  "all_selected_model_primary_diagnostics_met": false,
+  "shared_pretrained_start_for_fine_tuning_seeds": true,
+  "independent_from_scratch_seed_stability_established": false,
+  "model_or_frequency_retuned_on_test": false,
+  "final_model_frozen": true,
+  "universal_acceleration_claimed": false,
+  "interpretation": "Final evidence for this fixed model/protocol. Report unresolved diagnostics, finite-sample limits, seed scope, setup cost, and parameter-dependent efficiency."
+}

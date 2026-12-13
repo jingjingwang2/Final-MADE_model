@@ -1,0 +1,14 @@
+{
+  "selected_seed": 202,
+  "selected_sha256": "018c21dc1bb5ffacf7342ed9eb6bdc7c2bef15bf8382e53440d1a263c70aebca",
+  "baseline_sha256": "72defe09e8f07c6b1ce32a637a29293da2b136c8c3dff37db9666825e2bb0f66",
+  "validation_selection_score": 0.3557323230775431,
+  "selection_basis": "lowest predefined validation score among three reviewed fine-tuning seeds",
+  "protocol_sha256": "24f42b5beadb63cc393cb7500bac1c9504e2669ce591a9abce84529512997e58",
+  "split_sha256": "49aebbe41c1a432eca938eb2c93e623117df44faa3e65151ba919966cf361819",
+  "global_interval": 100,
+  "test_points": 27,
+  "frozen_before_test_configuration_evaluation": true,
+  "no_further_architecture_or_seed_selection": true,
+  "independent_from_scratch_seeds": false
+}

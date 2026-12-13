@@ -1,0 +1,51 @@
+{
+  "protocol_sha256": "24f42b5beadb63cc393cb7500bac1c9504e2669ce591a9abce84529512997e58",
+  "selected_points": [
+    {
+      "g": 0.55,
+      "T": 0.5,
+      "flagged_rows": 17,
+      "max_rhat": 2.498578522083475,
+      "min_bulk": 4.969059908446953
+    },
+    {
+      "g": 0.55,
+      "T": 0.6,
+      "flagged_rows": 10,
+      "max_rhat": 1.0307617333708305,
+      "min_bulk": 138.25811970406815
+    },
+    {
+      "g": 0.5,
+      "T": 1.6,
+      "flagged_rows": 1,
+      "max_rhat": 1.0104278075917423,
+      "min_bulk": 853.9915120698001
+    }
+  ],
+  "all_flagged_points": [
+    {
+      "g": 0.55,
+      "T": 0.5,
+      "flagged_rows": 17,
+      "max_rhat": 2.498578522083475,
+      "min_bulk": 4.969059908446953
+    },
+    {
+      "g": 0.55,
+      "T": 0.6,
+      "flagged_rows": 10,
+      "max_rhat": 1.0307617333708305,
+      "min_bulk": 138.25811970406815
+    },
+    {
+      "g": 0.5,
+      "T": 1.6,
+      "flagged_rows": 1,
+      "max_rhat": 1.0104278075917423,
+      "min_bulk": 853.9915120698001
+    }
+  ],
+  "max_points": 3,
+  "reason": "Predeclared convergence checks only; no weight or frequency changes."
+}
