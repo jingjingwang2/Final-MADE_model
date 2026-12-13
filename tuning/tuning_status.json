@@ -1,0 +1,18 @@
+{
+  "stage": "conditional_efficiency_tuning",
+  "complete": true,
+  "completed_tasks": 30,
+  "expected_tasks": 30,
+  "model_sha256": "72defe09e8f07c6b1ce32a637a29293da2b136c8c3dff37db9666825e2bb0f66",
+  "protocol_sha256": "be8a5873bf87431bcf830c972d498dfe3654ee4275328924b7e2a904f591770d",
+  "final_test_used": false,
+  "retraining_performed": false,
+  "training_seeds_represented": [
+    20261127
+  ],
+  "common_cadence_primary_comparisons": 48,
+  "common_cadence_pairs_with_both_diagnostics": 48,
+  "extended_diagnostic_flag_rows": 0,
+  "stable_model_qualified": false,
+  "interpretation": "Two-point development tuning only; compare costs, convergence and observable-specific ESS/s. No final-domain qualification."
+}

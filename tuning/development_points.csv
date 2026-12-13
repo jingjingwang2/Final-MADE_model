@@ -1,0 +1,3 @@
+g,T,role,source,sha256
+0.3,1.2,train_point,ising_data/ising_L16_g0.30_T1.20.npz,9ce0f2a939dfb2e65743728c55b233319c5478f0440161b2b88f3c615cff6795
+0.7,1.2,train_point,ising_data/ising_L16_g0.70_T1.20.npz,e53753e350a2fe11ffa8220e5c5420b6441b2471778c950ec24d5e21a667d8a1

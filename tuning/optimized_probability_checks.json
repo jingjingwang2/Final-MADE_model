@@ -1,0 +1,18 @@
+{
+  "cpu": {
+    "forward_max_absolute_error": 0.0,
+    "sequential_logits_max_absolute_error": 6.67572021484375e-06,
+    "sequential_log_q_max_absolute_error": 2.288818359375e-05,
+    "all_conditionals_checked": 256,
+    "unchanged_frozen_weights": true
+  },
+  "gpu": {
+    "forward_max_absolute_error": 0.0,
+    "sequential_logits_max_absolute_error": 3.0994415283203125e-06,
+    "sequential_log_q_max_absolute_error": 6.103515625e-05,
+    "all_conditionals_checked": 256,
+    "unchanged_frozen_weights": true
+  },
+  "one_time_cache_setup_seconds": 0.02852826899993488,
+  "setup_excluded_from_repeated_sampling_times": true
+}
