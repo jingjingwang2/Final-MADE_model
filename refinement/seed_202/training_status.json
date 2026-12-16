@@ -1,0 +1,18 @@
+{
+  "seed": 202,
+  "training_completed": true,
+  "completed_epochs": 50,
+  "best_epoch": 50,
+  "selection_score": 0.3557323230775431,
+  "seen_validation_nll": 0.30196176473803527,
+  "unseen_T_validation_nll": 0.40950288141705093,
+  "initial_metrics": {
+    "score": 0.36456006706215155,
+    "seen": 0.31088628949984337,
+    "unseen": 0.4182338446244597
+  },
+  "stop_reason": "epoch_limit",
+  "spent_training_seconds": 157.81713629699993,
+  "shared_pretrained_base": true,
+  "independent_from_scratch_training": false
+}
